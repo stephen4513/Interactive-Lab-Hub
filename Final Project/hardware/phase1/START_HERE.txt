@@ -1,0 +1,24 @@
+WAKEFRAME | PRINT CHECKLIST
+==========================
+
+1. SOFTCURVE GLASSES (print first)
+   In WakeFrame_SoftCurve_Fit_Kit/STL, print 1 each:
+   02_SoftCurve_Left_IMU.stl
+   03_IMU_lid.stl
+   04_SoftCurve_Right_Modulino.stl
+
+   Reuse your existing white v03 front by default.
+   01_Optional_Rainbow_Front.stl is an alternate fit comparison only.
+
+2. WALKMAN 45-DEGREE DOCK
+   In WakeFrame_Walkman_45/STL, print 1 each:
+   01_Pi5_base_power_relief.stl
+   02_45deg_four_corner_deck.stl
+   03_capsule_shell.stl
+
+   See the individual README files for assembly. Only import parts under STL
+   into the slicer. The CAD folders also contain references, not extra parts
+   to print. The seven STLs retain their original geometry.
+
+   Check the slicer time before starting both sets. Fit and cable clearance
+   still need a physical check. If short on time, prioritize the glasses.

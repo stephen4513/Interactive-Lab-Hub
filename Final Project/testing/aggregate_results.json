@@ -1,0 +1,22 @@
+{
+  "active_session_records": 17,
+  "sessions_with_structurally_valid_recordings": 16,
+  "attempted_trials": 21,
+  "valid_trials": 20,
+  "audio_trials": 17,
+  "led_trials": 3,
+  "valid_csv_rows": 45218,
+  "completed_questionnaires": 4,
+  "structured_trials": 7,
+  "demo_only_valid_trials": 13,
+  "means_preliminary": {
+    "ease_of_use": 4.0,
+    "button_intuitiveness": 4.25,
+    "helpfulness": 4.25
+  },
+  "audio_selected": 4,
+  "both_modes_tested_among_respondents": 2,
+  "team_member_respondents": 1,
+  "rating_scale_note": "Two V1 directions not independently confirmed; one reverse-coded after operator confirmation.",
+  "limitations": "Not unique-user count or detection accuracy. No ground-truth annotation. No missing responses imputed."
+}

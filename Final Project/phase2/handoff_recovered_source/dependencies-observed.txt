@@ -1,0 +1,11 @@
+# Observed on Pi, 2026-12-05; not an install lockfile
+Python 3.11.2
+FFmpeg /usr/bin/ffmpeg (version not measured)
+numpy==1.26.4
+Adafruit-Blinka==10.4.0
+adafruit-circuitpython-lsm6ds==4.6.3
+gpiod==2.6.0
+gpiozero==2.0.1
+pyserial==3.5
+# opencv-python and opencv-python-headless: no package metadata; actual cv2 import not tested
+# Arduino: Seeed nRF52 mbed-enabled board package, Seeed Arduino LSM6DS3; versions unverified
